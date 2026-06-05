@@ -1,0 +1,14 @@
+.container{
+text-align: center;
+}
+
+.button button{
+  padding: 20px;
+  margin:10px;
+  background-color: blue;
+
+}
+
+#message{
+  color:chocolate;
+}
